@@ -7,7 +7,7 @@ published: true
 
 **Programme 2026-2027**<br>
 **Pour les familles** : 
-La Forest school proposera cette année un atelier à la journée le dimanche de 10h à 16h (04/10/26 et 18/04/27) et un atelier week-end avec bivouac et thème les samedis et dimanches de 15h à 13h30 (we 17-18/10/26 et 22-23/05/27).<br>
+La Forest school proposera cette année un atelier à la journée le dimanche de 10h à 16h (04/10/26 et 04/04/27) et un atelier week-end avec bivouac et thème les samedis et dimanches de 15h à 13h30 (we 17-18/10/26 et 22-23/05/27).<br>
 L'inscription sera désormais possible à chaque atelier.
 
 **Pour les structures d'accueil** : ALSH, Ecoles, Crèches, etc : Contactez-nous pour construire ensemble un projet adapté à vos besoins !<br>
