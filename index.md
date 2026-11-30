@@ -15,10 +15,10 @@ Les tarifs des cotisations aux ateliers et de l'adhésion à l'association ont �
 
 **Nos rendez-vous**
 
-- Jeudi 08 octobre : Yoga du Rire - **10h30 / 12h00 - Maison Ursule - salle étage1** (Port du Fret - Crozon)
-- Vendredi 16 octobre : Yoga du Rire - **19h00/20h30 - Maison des associations - salle étage1** (Lanveoc)
+- Jeudi 03 décembre : Yoga du Rire - **10h30 / 12h00 - Maison Ursule - salle étage1** (Port du Fret - Crozon)
+- Vendredi 18 décembre : Yoga du Rire - **19h00/20h30 - Maison des associations - salle étage1** (Lanveoc)
 
-- **AVANT le 08 octobre : INSCRIPTION pour l'atelier WEEK-END BIVOUAC Familles des bois du 17-18/10 !**
+- **AVANT le 21 mars 2027 : INSCRIPTION pour l'atelier Familles des bois du 04/04/27 !**
 
     
 <br>
