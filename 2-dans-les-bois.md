@@ -4,6 +4,7 @@ title: Dans les Bois
 permalink: /dans-les-bois/
 published: true
 ---
+**Prochain atelier Familles des bois le dimanche 04 avril ! Inscription avant le 21 mars 2027**<br>
 
 **Programme 2026-2027**<br>
 **Pour les familles** : 
