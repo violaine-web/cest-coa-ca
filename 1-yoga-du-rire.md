@@ -15,18 +15,22 @@ Consulter les tarifs et s'inscrire [en ligne](https://www.helloasso.com/associat
 <br>
 Pour participer à cet atelier vous devez être adhérent·e de l'association, c'est par [ici](https://www.helloasso.com/associations/c-est-coaca-c-est-de-la-culture-d-ocytocine-pour-accorder-le-coeur-et-les-actes/adhesions/adhesion-2026-2027)
 <br>
-<center><img class="fit-picture" src="../../../assets/img/Bienfaits-du-rire-800x450.jpg"
-     alt="Bienfaits du Yoga du Rire"></center>
 
-**Offrez-vous / offrez leur un bon cadeau pour une séance de YOGA du RIRE !** !<br>
+Un cadeau bien-être pour Noël ? 
+**Offrez-vous / offrez leur un bon cadeau pour une séance, une carte de 10 ou une année de YOGA du RIRE !** !<br>
+
 pour les adultes, c'est par [ici !](https://www.helloasso.com/associations/c-est-coaca-c-est-de-la-culture-d-ocytocine-pour-accorder-le-coeur-et-les-actes/paiements/bon-cadeau-yoga-du-rire)<br>
 et pour les enfants par [là !](https://www.helloasso.com/associations/c-est-coaca-c-est-de-la-culture-d-ocytocine-pour-accorder-le-coeur-et-les-actes/paiements/bon-cadeau-yoga-du-rire-enfant-2)<br>
-<img class="fit-picture" src="../../../assets/img/boncadeauyogadurire.jpg"
+<img class="fit-picture" src="../../../assets/img/bon-cadeau-pluriel-noel26.jpg"
      alt="Bon cadeau pour une séance de yoga du rire">
 
 <h4>Venir en tenue confortable et de préférence avec des chaussons !</h4>
 <br>
 
+<center><img class="fit-picture" src="../../../assets/img/Bienfaits-du-rire-800x450.jpg"
+     alt="Bienfaits du Yoga du Rire"></center>
+
+     
 <!--
 **Tarifs** LA SEANCE DE DECOUVERTE VOUS EST OFFERTE ! 
 
