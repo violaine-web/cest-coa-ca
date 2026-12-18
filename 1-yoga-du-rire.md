@@ -16,8 +16,8 @@ Consulter les tarifs et s'inscrire [en ligne](https://www.helloasso.com/associat
 Pour participer à cet atelier vous devez être adhérent·e de l'association, c'est par [ici](https://www.helloasso.com/associations/c-est-coaca-c-est-de-la-culture-d-ocytocine-pour-accorder-le-coeur-et-les-actes/adhesions/adhesion-2026-2027)
 <br>
 
-Un cadeau bien-être pour Noël ? 
-**Offrez-vous / offrez leur un bon cadeau pour une séance, une carte de 10 ou une année de YOGA du RIRE !** !<br>
+**Un cadeau bien-être pour Noël ?**
+Offrez-vous / offrez leur un bon cadeau pour une séance, une carte de 10 ou une année de YOGA du RIRE !<br>
 
 pour choisir et payer votre bon cadeau c'est par [ici !](https://www.helloasso.com/associations/c-est-coaca-c-est-de-la-culture-d-ocytocine-pour-accorder-le-coeur-et-les-actes/evenements/bon-cadeau-noel-2026)<br>
 
