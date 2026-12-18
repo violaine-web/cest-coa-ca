@@ -4,6 +4,8 @@ layout: home
 
 **Actualités**
 
+**Des bons cadeaux sont disponibles pour offrir du rire à Noël !** rdv sur la page Yoga du rire ! 
+
 Nos activités reprennent avec de nouvelles formules pour cette année 2026-2027 !
 
 Les séances de **Yoga du Rire** seront maintenant de 1h30 afin de pouvoir intégrer un temps plus long de relaxation (surprise à découvrir) et une nouvelle séance ouvre à Lanvéoc le vendredi soir (1*/mois)
@@ -15,7 +17,7 @@ Les tarifs des cotisations aux ateliers et de l'adhésion à l'association ont �
 
 **Nos rendez-vous**
 
-- Jeudi 17 décembre : Yoga du Rire - **10h30 / 12h00 - Maison Ursule - salle étage1** (Port du Fret - Crozon)
+- Jeudi 7 janvier 2027 : Yoga du Rire - **10h30 / 12h00 - Maison Ursule - salle étage1** (Port du Fret - Crozon)
 - Vendredi 18 décembre : Yoga du Rire - **19h00/20h30 - Maison des associations - salle étage1** (Lanveoc)
 
 - **AVANT le 21 mars 2027 : INSCRIPTION pour l'atelier Familles des bois du 04/04/27 !**
