@@ -5,7 +5,8 @@ permalink: /contact/
 ---
 Pour plus d'informations, contactez-nous par mail : <a href="mailto:contact@cest-coaca.fr">contact@cest-coaca.fr</a>
 <br>
-Retrouvez-nous sur Facebook : https://www.facebook.com/profile.php?id=61566927644585</a>
+Retrouvez-nous sur Facebook : 
+- <a href="https://www.facebook.com/profile.php?id=61566927644585/">L'actualité de l'association</a>
 
 **Contacts des responsables d'activités**<br> 
 
